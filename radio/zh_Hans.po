@@ -25,9 +25,8 @@ msgid "receive-only build: no transmit"
 msgstr "仅接收版本：不能发射"
 
 #: src/link.rs:1323
-#, fuzzy
 msgid "KISS on: one engine at a time"
-msgstr "KISS已开：一次只能用一个引擎"
+msgstr "KISS已开：一次只能启用一个引擎"
 
 #: src/link.rs:1326
 #, fuzzy
@@ -275,7 +274,6 @@ msgid "auto reply: up to 45 printable characters"
 msgstr "自动回复：最多45个可打印字符"
 
 #: src/link/sub.rs:932
-#, fuzzy
 msgid "frequency: APRS takes 64-300 or 430-440 MHz"
 msgstr "频率：APRS用64-300或430-440 MHz"
 
@@ -1035,9 +1033,8 @@ msgid "Relay others' packets."
 msgstr "转发他人的数据包。"
 
 #: src/screens/groups.rs:199
-#, fuzzy
 msgid "Where 0 5 3's KISS goes: cable or Bluetooth."
-msgstr "0 5 3的KISS输出到：数据线或Bluetooth。"
+msgstr "0 5 3的KISS输出目标：数据线或蓝牙。"
 
 #: src/screens/groups.rs:200
 #, fuzzy
@@ -1107,7 +1104,6 @@ msgid "What home shows."
 msgstr "主屏显示内容。"
 
 #: src/screens/groups.rs:216
-#, fuzzy
 msgid "S-meter, power-on message, boot screen, airband 8.33 kHz names."
 msgstr "S表、开机信息、启动画面、航空波段8.33 kHz名称。"
 
@@ -1194,9 +1190,8 @@ msgid "Auto lock, key test, shortcuts, PTT B."
 msgstr "自动锁定、按键测试、快捷键、PTT B。"
 
 #: src/screens/groups.rs:236
-#, fuzzy
 msgid "Bluetooth, link status, cable port."
-msgstr "Bluetooth、链接状态、数据线端口。"
+msgstr "蓝牙、连接状态、数据线端口。"
 
 #: src/screens/groups.rs:237
 #, fuzzy
@@ -1327,7 +1322,6 @@ msgstr "仅此寻呼码：OK输入，#清除。"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:276
-#, fuzzy
 msgctxt "rm08"
 msgid "Only this capcode: Push or MENU types it, # clears it."
 msgstr "仅此寻呼码：Push或MENU输入，#清除。"
@@ -1507,7 +1501,6 @@ msgid "Logo, the owner card, or your picture after the logo."
 msgstr "徽标、机主卡片，或徽标后显示你的图片。"
 
 #: src/screens/groups.rs:326
-#, fuzzy
 msgid "How long your picture shows; any key skips it."
 msgstr "你的图片显示时长；任意键跳过。"
 
@@ -1629,12 +1622,10 @@ msgid "Higher needs a louder voice: 1 keys easiest."
 msgstr "越高需越大声：1最易触发。"
 
 #: src/screens/groups.rs:357
-#, fuzzy
 msgid "Hang time after speech."
 msgstr "语音后的保持时间。"
 
 #: src/screens/groups.rs:361
-#, fuzzy
 msgid "1-12, higher is louder on air (10-12 for quiet mics)."
 msgstr "1-12，越高发射越响（安静的麦克风用10-12）。"
 
@@ -1744,21 +1735,18 @@ msgid "Slot B transmits on slot B; Off does nothing."
 msgstr "槽位B在槽位B发射；关则无作用。"
 
 #: src/screens/groups.rs:393
-#, fuzzy
 msgid "The Bluetooth link to Ferrite Console."
-msgstr "连接Ferrite Console的Bluetooth链接。"
+msgstr "连接Ferrite控制台的蓝牙连接。"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:393
-#, fuzzy
 msgctxt "rm08"
 msgid "The Bluetooth module on or off (also 0 3 9 1)."
-msgstr "Bluetooth模块开或关（也可0 3 9 1）。"
+msgstr "蓝牙模块开或关（也可0 3 9 1）。"
 
 #: src/screens/groups.rs:394
-#, fuzzy
 msgid "Cable and Bluetooth now."
-msgstr "数据线和Bluetooth当前状态。"
+msgstr "数据线和蓝牙当前状态。"
 
 #: src/screens/groups.rs:395
 #, fuzzy
@@ -1806,9 +1794,8 @@ msgid "Fast only while needed, or always."
 msgstr "仅需要时高速，或始终高速。"
 
 #: src/screens/groups.rs:515
-#, fuzzy
 msgid "KISS waits. Bluetooth is off: 0 9 2 1."
-msgstr "KISS等待中。Bluetooth已关：0 9 2 1。"
+msgstr "KISS等待中。蓝牙已关：0 9 2 1。"
 
 #: src/screens/groups.rs:1787
 #, fuzzy
@@ -1891,9 +1878,8 @@ msgid "CPU: the last 10 s. RAM: the most since power-on. Clock: its speed now, i
 msgstr "CPU：最近10秒。RAM：开机以来最大值。时钟：当前速度及切换。"
 
 #: src/screens/link.rs:159
-#, fuzzy
 msgid "Ferrite Console connects by cable or Bluetooth."
-msgstr "Ferrite Console通过数据线或Bluetooth连接。"
+msgstr "Ferrite控制台通过数据线或蓝牙连接。"
 
 #: src/screens/map.rs:372
 #, fuzzy
@@ -3155,14 +3141,12 @@ msgid "{}: {} takes {}"
 msgstr "{}：{}需要{}"
 
 #: src/term/cmd.rs:626
-#, fuzzy
 msgid "offset: simplex, or MHz with a sign, e.g. +5 or -0.6"
-msgstr "offset：simplex，或带符号的MHz，如+5或-0.6"
+msgstr "offset：频差设为 simplex 或带符号MHz，如 +5 或 -0.6"
 
 #: src/term/cmd.rs:638
-#, fuzzy
 msgid "step: one of the radio's steps, e.g. 12.5kHz or 25kHz"
-msgstr "step：电台支持的步进之一，如12.5kHz或25kHz"
+msgstr "step：电台支持的步进之一，如 12.5kHz 或 25kHz"
 
 #: src/term/cmd.rs:731
 #, fuzzy
@@ -3170,9 +3154,8 @@ msgid "{}: no such field; help lists them"
 msgstr "{}：无此字段；help会列出"
 
 #: src/term/cmd.rs:753
-#, fuzzy
 msgid "reverse: on or off"
-msgstr "reverse：on或off"
+msgstr "reverse：倒频设为 on 或 off"
 
 #: src/term/cmd.rs:771
 #, fuzzy
@@ -3180,14 +3163,12 @@ msgid "{}: needs a value, e.g. {}=..."
 msgstr "{}：需要一个值，如{}=..."
 
 #: src/term/cmd.rs:813
-#, fuzzy
 msgid "zone: zone {} doesn't exist; the radio has {}"
-msgstr "zone：区域{}不存在；电台有{}个"
+msgstr "zone：分区{}不存在；电台共有{}个分区"
 
 #: src/term/cmd.rs:822
-#, fuzzy
 msgid "squelch: global, or 0 to 9"
-msgstr "squelch：global，或0至9"
+msgstr "squelch：静噪设为 global 或 0 至 9"
 
 #: src/term/cmd.rs:888
 #, fuzzy
@@ -3525,54 +3506,44 @@ msgid ": off, 100.0, D023N, or a mode and value (ctcss 100.0, dcs-n 023, dcs-i 0
 msgstr "：off、100.0、D023N，或模式加值（ctcss 100.0、dcs-n 023、dcs-i 023）"
 
 #: src/term/cmd.rs:853
-#, fuzzy
 msgid "zone: full (256 channels at most)"
-msgstr "zone：已满（最多256个信道）"
+msgstr "zone：分区已满（最多256个信道）"
 
 #: src/term/cmd.rs:886
-#, fuzzy
 msgid "ch: which channel, e.g. ch 12"
-msgstr "ch：哪个信道，如ch 12"
+msgstr "ch：指定信道，如 ch 12"
 
 #: src/term/cmd.rs:897
-#, fuzzy
 msgid "ch: the RX MHz after the name"
-msgstr "ch：名称后接RX MHz"
+msgstr "ch：名称后接RX频率（MHz）"
 
 #: src/term/cmd.rs:1041
-#, fuzzy
 msgid "zone: which zone, e.g. zone 2 \"Repeaters\""
-msgstr "zone：哪个区域，如zone 2 \"Repeaters\""
+msgstr "zone：指定分区，如 zone 2 \"Repeaters\""
 
 #: src/term/cmd.rs:1082
-#, fuzzy
 msgid "preset: which one, e.g. preset 1 \"2 m\" 144 148"
-msgstr "preset：哪个预设，如preset 1 \"2 m\" 144 148"
+msgstr "preset：指定预设，如 preset 1 \"2 m\" 144 148"
 
 #: src/term/cmd.rs:1086
-#, fuzzy
 msgid "preset: the start in MHz after the name"
-msgstr "preset：名称后接起点MHz"
+msgstr "preset：名称后接起始频率（MHz）"
 
 #: src/term/cmd.rs:1087
-#, fuzzy
 msgid "preset: the end in MHz after the start"
-msgstr "preset：起点后接终点MHz"
+msgstr "preset：起始频率后接终止频率（MHz）"
 
 #: src/term/cmd.rs:1119
-#, fuzzy
 msgid "quick 3 \"On my way\", quick 3 factory, or quick 3 to show it"
-msgstr "quick 3 \"On my way\"、quick 3 factory，或quick 3显示"
+msgstr "quick 3 \"On my way\"、quick 3 factory，或输入 quick 3 查看"
 
 #: src/term/cmd.rs:1154
-#, fuzzy
 msgid "a menu number from MENU, e.g. 0 7 1 (Theme)"
 msgstr "MENU中的菜单编号，如0 7 1（主题）"
 
 #: src/term/cmd.rs:1478
-#, fuzzy
 msgid "choices: a menu number alone, e.g. choices 0 7 1"
-msgstr "choices：仅菜单编号，如choices 0 7 1"
+msgstr "choices：仅接菜单编号，如 choices 0 7 1"
 
 #: src/term/cmd.rs:1564
 #, fuzzy
@@ -3590,12 +3561,10 @@ msgid "ui, ui keys, ui status or ui radio"
 msgstr "ui、ui keys、ui status或ui radio"
 
 #: src/term/cmd.rs:1915
-#, fuzzy
 msgid "home: a channel number, or none"
-msgstr "home：信道编号，或none"
+msgstr "home：主信道编号，或 none"
 
 #: src/term/cmd.rs:1930
-#, fuzzy
 msgid "clear channels N: deletes every channel"
 msgstr "clear channels N：删除所有信道"
 
@@ -3890,16 +3859,14 @@ msgid "  si 10 00   si prop 4001 [0003]   an SI4732 command; get or set a proper
 msgstr "  si 10 00   si prop 4001 [0003]   SI4732命令；读取或设置属性"
 
 #: src/term/cmd.rs:3080
-#, fuzzy
 msgid "  bt AT+VERS?            ask the Bluetooth module (AT, AT+HELP, AT+WORD? only)"
-msgstr "  bt AT+VERS?            查询Bluetooth模块（仅AT、AT+HELP、AT+WORD?）"
+msgstr "  bt AT+VERS?            查询蓝牙模块（仅AT、AT+HELP、AT+WORD?）"
 
 #. the RM-08's wording (its own key names)
 #: src/term/cmd.rs:3080
-#, fuzzy
 msgctxt "rm08"
 msgid "  bt   bt list   bt ver  the Bluetooth module: its state, devices found, version"
-msgstr "  bt   bt list   bt ver  Bluetooth模块：状态、找到的设备、版本"
+msgstr "  bt   bt list   bt ver  蓝牙模块：状态、找到的设备、版本"
 
 #: src/term/cmd.rs:3081
 #, fuzzy
@@ -3914,9 +3881,8 @@ msgid "  bt search   bt stop   search for devices (30 s); stop searching"
 msgstr "  bt search   bt stop   搜索设备（30 s）；停止搜索"
 
 #: src/term/cmd.rs:3082
-#, fuzzy
 msgid "  bt pace B G            Bluetooth sends B-byte bursts G ms apart (RAM only)"
-msgstr "  bt pace B G            Bluetooth以B字节为一组、间隔G ms发送（仅RAM）"
+msgstr "  bt pace B G            蓝牙以B字节为一组、间隔G ms发送（仅RAM）"
 
 #. the RM-08's wording (its own key names)
 #: src/term/cmd.rs:3082
@@ -3961,9 +3927,8 @@ msgid "  gps standby 60 quiet   bench test: NMEA off, CAS12; NMEA on after the w
 msgstr "  gps standby 60 quiet   台架测试：NMEA关，CAS12；唤醒后或63 s后NMEA开"
 
 #: src/term/cmd.rs:3090
-#, fuzzy
 msgid "  mic                    bench test: 32 ms of the mic tap (PA0) at 8 kHz, summed up"
-msgstr "  mic                    台架测试：以8 kHz采集32 ms麦克风抽头（PA0）并汇总"
+msgstr "  mic                    台架测试：以8 kHz采集32 ms话筒抽头（PA0）并汇总"
 
 #: src/term/cmd.rs:3091
 #, fuzzy
@@ -4110,9 +4075,8 @@ msgstr "耳机和音箱：搜索、连接、音量。"
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:28
-#, fuzzy
 msgid "The Bluetooth module on or off (also 0 9 2 1)."
-msgstr "Bluetooth模块开或关（也可0 9 2 1）。"
+msgstr "蓝牙模块开或关（也可0 9 2 1）。"
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:29
